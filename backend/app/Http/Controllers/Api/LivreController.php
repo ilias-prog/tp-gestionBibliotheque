@@ -80,7 +80,7 @@ class LivreController extends Controller
         ], 200);
     }
 
-
+    // PATCH : modifier partiellement un livre
     public function patch(Request $request, $id)
     {
         $livre = Livre::find($id);
@@ -106,7 +106,7 @@ class LivreController extends Controller
         ], 200);
     }
 
-
+    // DELETE : supprimer un livre
     public function destroy($id)
     {
         $livre = Livre::find($id);
