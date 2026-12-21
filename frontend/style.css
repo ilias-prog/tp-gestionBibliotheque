@@ -1,0 +1,63 @@
+
+/* Style général */
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Titre */
+h2 {
+    font-weight: bold;
+    color: #212529;
+}
+
+/* Card */
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+/* Tableau */
+.table {
+    vertical-align: middle;
+}
+
+.table th {
+    padding: 15px;
+}
+
+.table td {
+    padding: 12px;
+}
+
+/* Boutons */
+.btn {
+    border-radius: 6px;
+}
+
+/* Formulaire */
+.form-control {
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* Messages */
+#message {
+    margin-bottom: 15px;
+}
+
+/* Modal */
+.modal-content {
+    border: none;
+    border-radius: 12px;
+}
